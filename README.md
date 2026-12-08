@@ -1,5 +1,8 @@
-Me oriento a la computación científica. Con experiencia en análisis numérico,
-redes neuronales y procesamiento de imagenes satelitales.
+### Hola 
+Soy Gino.
+Tengo interés en la computación científica.
+Con experiencia en análisis numérico,
+redes neuronales y procesamiento de imágenes satelitales.
 
 ### Skills 
 
