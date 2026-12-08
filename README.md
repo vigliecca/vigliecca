@@ -2,7 +2,7 @@
 Soy Gino.
 Tengo interés en la computación científica y formación sólida en
 física y matemática.
-Con experiencia en análisis numérico,
+Con experiencia en análisis de datos, análisis numérico,
 redes neuronales y procesamiento de imágenes satelitales.
 
 ### Skills 
